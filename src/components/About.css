@@ -1,65 +1,47 @@
 .about {
   position: relative;
   z-index: 10;
-  min-height: auto;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  padding: 280px 8vw;
+  padding: var(--section-y) var(--pad);
 }
 
-.about-label {
-  font-family: monospace;       /*c4*/
-  font-size: 40px;              /*c3*/
-  letter-spacing: 0.40em;       /*c2*/
-  color: white; 
-  text-transform: uppercase;    /*c5*/
-  margin-bottom: 150px;         /*c1*/
-  text-align: center;
-}
-
-.about-content {
-  max-width: 560px;
-  display: flex;
-  flex-direction: column;
-  gap: 20px;
+.about-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  gap: clamp(28px, 5vw, 80px);
+  align-items: start;
 }
 
 .about-heading {
-  font-family: monospace;
-  font-size: clamp(1.5rem, 3vw, 2.2rem);
+  font-family: var(--font-display);
+  font-size: clamp(1.7rem, 3.4vw, 2.7rem);
+  line-height: 1.18;
   font-weight: 600;
-  color: rgba(255, 255, 255, 0.92);
-  margin: 0;
   letter-spacing: -0.02em;
+  color: var(--ink);
+  margin: 0;
 }
 
 .about-body {
-  font-family: monospace;
-  font-size: 1.15rem;
+  font-size: 15px;
   line-height: 1.8;
-  color: rgba(255, 255, 255, 0.4);
-  margin: 0;
+  color: var(--body);
+  margin: 0 0 16px;
 }
 
 .morebtn {
-  margin-top: 50px;
-}
-
-.morebtn button {
-  font-family: monospace;
-  font-size: 12px;
-  letter-spacing: 0.1em;
-  color: rgba(255, 255, 255, 0.5);
+  display: inline-flex; align-items: center; gap: 7px;
+  margin-top: 10px;
+  font-size: 13px; letter-spacing: 0.03em;
+  color: var(--ink);
   background: transparent;
-  border: 1px solid rgba(255, 255, 255, 0.15);
-  padding: 8px 20px;
-  border-radius: 13px;
+  border: 1px solid var(--line);
+  padding: 11px 20px;
+  border-radius: 999px;
   cursor: pointer;
-  transition: all 0.2s ease;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
 }
+.morebtn:hover { background: #fff; color: #000; border-color: #fff; }
 
-.morebtn button:hover {
-  color: rgba(255, 255, 255, 0.9);
-  border-color: rgba(255, 255, 255, 0.4);
+@media (max-width: 820px) {
+  .about-grid { grid-template-columns: 1fr; }
 }

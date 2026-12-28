@@ -1,53 +1,42 @@
-import {motion} from "framer-motion"
-import { SiReact, SiJavascript, SiCss, SiPython, SiC } from "react-icons/si"
-import { SiBrave } from "react-icons/si"
-import { SiGit } from "react-icons/si"
-import { SiGithub } from "react-icons/si"
-import { SiExpress } from "react-icons/si"
-import { SiEclipseide } from "react-icons/si"
-import { SiVscodium } from "react-icons/si"
-import { SiLeetcode } from "react-icons/si"
+import {
+  SiReact, SiJavascript, SiCss, SiPython, SiGit, SiGithub,
+  SiExpress, SiEclipseide, SiVscodium, SiLeetcode, SiMysql, SiSupabase, SiNodedotjs,
+} from "react-icons/si"
 import { FaJava } from "react-icons/fa"
 import "./Ticker.css"
 
-
 const icons = [
-    {icon:<SiReact/>},
-    {icon:<SiJavascript/>},
-    {icon:<SiCss/>},
-    {icon:<SiPython/>},
-    {icon:<SiGit/>},
-    {icon:<SiGithub/>},
-    {icon:<SiExpress/>},
-    {icon:<SiEclipseide/>},
-    {icon:<SiVscodium/>},
-    {icon:<SiLeetcode/>},
-    {icon:<FaJava/>}
+  { name: "React", icon: <SiReact /> },
+  { name: "JavaScript", icon: <SiJavascript /> },
+  { name: "CSS", icon: <SiCss /> },
+  { name: "Node.js", icon: <SiNodedotjs /> },
+  { name: "Express", icon: <SiExpress /> },
+  { name: "MySQL", icon: <SiMysql /> },
+  { name: "Supabase", icon: <SiSupabase /> },
+  { name: "Python", icon: <SiPython /> },
+  { name: "Java", icon: <FaJava /> },
+  { name: "Git", icon: <SiGit /> },
+  { name: "GitHub", icon: <SiGithub /> },
+  { name: "VS Code", icon: <SiVscodium /> },
+  { name: "Eclipse", icon: <SiEclipseide /> },
+  { name: "LeetCode", icon: <SiLeetcode /> },
 ]
 
-const doubled = [...icons , ...icons, ...icons ,...icons]
+const doubled = [...icons, ...icons]
 
-  export function Ticker() {
+export function Ticker() {
   return (
-    <div className="ticker-outer">
+    <div className="ticker-outer" aria-label="Toolbox">
       <div className="ticker-wrap">
-        <motion.div
-          className="ticker-track"
-          animate={{ x: ["0%", "-25%"] }}
-          transition={{ duration: 15,
-             repeat: Infinity,
-              ease: "linear",
-            repeat:Infinity,
-          repeatType:"loop",
-         }}
-        >
+        <div className="ticker-track">
           {doubled.map((item, i) => (
-            <div className="ticker-item" key={i}>
+            <span className="ticker-item" key={i} aria-hidden={i >= icons.length}>
               <span className="ticker-icon">{item.icon}</span>
-            </div>
+              <span className="ticker-name">{item.name}</span>
+              <span className="ticker-sep" aria-hidden="true">·</span>
+            </span>
           ))}
-        </motion.div>
-        
+        </div>
       </div>
     </div>
   )

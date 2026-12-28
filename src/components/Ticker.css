@@ -1,83 +1,33 @@
+.ticker-outer { position: relative; z-index: 10; }
+
 .ticker-wrap {
-  width: 100%;
   overflow: hidden;
-  padding-left: 8vw;
-  padding-right: 8vw;
-  border-top: 1px solid rgba(255, 255, 255, 0.06);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  padding: 18px 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
 }
 
 .ticker-track {
   display: flex;
-  gap: 48px;
+  gap: 44px;
   width: max-content;
+  animation: ticker-scroll 36s linear infinite;
+}
+.ticker-wrap:hover .ticker-track { animation-play-state: paused; }
+
+@keyframes ticker-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
 }
 
 .ticker-item {
   display: flex;
-  flex-direction: column;
   align-items: center;
-  gap: 6px;
-  min-width: 60px;
-  padding: 2px;
+  gap: 10px;
+  white-space: nowrap;
 }
-
-.ticker-icon {
-  font-size: 24px;
-  color: rgba(255, 255, 255, 0.5);
-  display: flex;
-}
-
-.ticker-name {
-  font-family: monospace;
-  font-size: 11px;
-  color: rgba(255, 255, 255, 0.25);
-  letter-spacing: 0.05em;
-}
-.ticker-wrap {
-  width: 100%;
-  overflow: hidden;
-  padding: 16px 0;
-  border-top: 1px solid rgba(255, 255, 255, 0.06);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
-  display: flex;
-  justify-content: center;
-}
-
-.ticker-track {
-  display: flex;
-  gap: 48px;
-  width: max-content;
-}
-
-.ticker-item {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 6px;
-  min-width: 60px;
-}
-
-.ticker-icon {
-  font-size: 24px;
-  color: rgba(255, 255, 255, 0.5);
-  display: flex;
-}
-
-.ticker-name {
-  font-family: monospace;
-  font-size: 11px;
-  color: rgba(255, 255, 255, 0.25);
-  letter-spacing: 0.05em;
-}
-
-.ticker-outer {
-  padding: 0 1vw;
-}
-
-.ticker-wrap {
-  overflow: hidden;
-  padding: 12px 0;
-  border-top: 1px solid rgba(255, 255, 255, 0.06);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
-}
+.ticker-icon { font-size: 19px; color: var(--muted); display: flex; }
+.ticker-name { font-size: 12px; letter-spacing: 0.06em; color: var(--muted); text-transform: lowercase; }
+.ticker-sep { color: var(--faint); margin-left: 24px; font-size: 14px; }

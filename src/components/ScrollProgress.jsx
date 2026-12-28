@@ -19,8 +19,8 @@ export function ScrollProgress() {
       top: 0,
       left: 0,
       width: `${progress}%`,
-      height: "4px",
-      background: "rgba(255, 255, 255, 0.5)",
+      height: "2px",
+      background: "rgba(255, 255, 255, 0.75)",
       zIndex: 9999,
       transition: "width 0.1s ease",
       pointerEvents: "none"
