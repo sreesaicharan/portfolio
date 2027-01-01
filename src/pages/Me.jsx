@@ -2,7 +2,6 @@ import { useEffect, useRef, useState } from "react"
 import { Dithering } from "@paper-design/shaders-react"
 import { ChessCard, LeetCodeCard } from "../components/StatsGrid"
 import { Cursor } from "../components/Cursor"
-import { ArrowLeft, ArrowUpRight } from "lucide-react"
 import { useNavigate } from "react-router-dom"
 import "./Me.css"
 
@@ -69,7 +68,7 @@ export default function Me() {
       />
 
       <button className="me-back" onClick={() => navigate("/")}>
-        <ArrowLeft size={15} /> back
+        back
       </button>
 
       <div className="me-content">
@@ -82,23 +81,23 @@ export default function Me() {
         />
 
         <p className="me-para">
-          Haven&rsquo;t done many projects yet — but I&rsquo;ll keep updating the project
+          Haven&rsquo;t done many projects yet, but I&rsquo;ll keep updating the project
           section after building cool stuff. This site itself is one of them.
         </p>
 
         <p className="me-para">
           My hobbies are cricket, badminton, and a lot of chess in my free time.
-          I also genuinely enjoy DSA — some proof-of-work below.
+          I also genuinely enjoy DSA, with some proof of work below.
         </p>
 
         <div className="me-section">
           <span className="me-label chess-label">chess</span>
           <p className="me-para">
             Started playing chess in 2017, online for about 5 years. I don&rsquo;t play
-            much blitz or bullet — trying to reach 1k rapid. Come back, you might see it.
+            much blitz or bullet. Trying to reach 1k rapid. Come back, you might see it.
             Want a game?{" "}
             <a href="https://www.chess.com/member/saicharan2723" target="_blank" rel="noreferrer">
-              my chess.com <ArrowUpRight size={13} />
+              my chess.com
             </a>
           </p>
           <ChessCard />
@@ -107,14 +106,14 @@ export default function Me() {
         <div className="me-section">
           <span className="me-label leetcode-label">leetcode</span>
           <p className="me-para">
-            Started LeetCode recently. I genuinely don&rsquo;t do it for jobs — just solve
+            Started LeetCode recently. I genuinely don&rsquo;t do it for jobs. I just solve
             some problems daily when I can, mostly to get better at thinking.
           </p>
           <LeetCodeCard />
         </div>
 
         <button className="me-back-bottom" onClick={() => navigate("/")}>
-          <ArrowLeft size={14} /> back to the portfolio
+          back to the portfolio
         </button>
       </div>
     </div>

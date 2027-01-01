@@ -1,12 +1,11 @@
 import "./Hero.css"
-import { ArrowDown } from "lucide-react"
 import { SiGithub } from "react-icons/si"
 import { FaLinkedin } from "react-icons/fa"
 
 const facts = [
   ["based in", "Amrita Vishwa Vidyapeetham, India"],
   ["studying", "B.Tech Computer Science"],
-  ["currently", "building web projects & learning DSA"],
+  ["currently", "2nd year, building web projects & learning new things"],
 ]
 
 export function Hero() {
@@ -20,7 +19,7 @@ export function Hero() {
           mostly with React, and a lot of curiosity.
         </p>
         <div className="hero-ctas">
-          <a className="hero-cta primary" href="#projects">see my work <ArrowDown size={15} /></a>
+          <a className="hero-cta primary" href="#projects">see my work</a>
         </div>
       </div>
 

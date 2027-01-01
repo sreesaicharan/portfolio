@@ -1,5 +1,4 @@
 import "./Projects.css"
-import { ArrowUpRight } from "lucide-react"
 import { SiGithub } from "react-icons/si"
 
 const projects = [
@@ -48,7 +47,7 @@ export function Projects() {
               <span className="project-year">{project.year}</span>
               <div className="project-links">
                 <a href={project.livedemo} target="_blank" rel="noreferrer" className="project-live">
-                  live demo <ArrowUpRight size={14} />
+                  live demo
                 </a>
                 <a href={project.repo} target="_blank" rel="noreferrer" className="project-github" aria-label={`${project.name} on GitHub`}>
                   <SiGithub size={18} />
@@ -62,7 +61,7 @@ export function Projects() {
       <p className="projects-more" data-reveal>
         more experiments on{" "}
         <a href="https://github.com/sreesaicharan" target="_blank" rel="noreferrer">
-          github <ArrowUpRight size={13} />
+          github
         </a>
       </p>
     </section>

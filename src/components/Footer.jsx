@@ -1,6 +1,6 @@
 import { SiGithub } from "react-icons/si"
 import { FaLinkedin } from "react-icons/fa"
-import { Mail, ArrowUp } from "lucide-react"
+import { Mail } from "lucide-react"
 import { useNavigate } from "react-router-dom"
 import "./Footer.css"
 
@@ -29,7 +29,7 @@ export function Footer() {
           <a href="mailto:saicharanlogi@gmail.com" className="footer-link" aria-label="Email"><Mail size={21} strokeWidth={1.5} /></a>
         </div>
         <p className="footer-copy">© {new Date().getFullYear()} Sai Charan</p>
-        <a className="back-top" href="#home">back to top <ArrowUp size={13} /></a>
+        <a className="back-top" href="#home">back to top</a>
       </div>
     </footer>
   )
