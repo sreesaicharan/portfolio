@@ -6,16 +6,16 @@ const projects = [
     name: "Portfolio",
     year: "2026",
     description:
-      "Personal portfolio in React and vanilla CSS — live shader background, Chess.com & LeetCode stats from public APIs, and a Supabase-powered guestbook people can actually sign.",
+      "Personal portfolio in React and vanilla CSS, live shader background, Chess.com & LeetCode stats from public APIs, and a Supabase powered guestbook people can actually sign.",
     stack: ["React", "CSS", "GraphQL", "Supabase"],
     repo: "https://github.com/sreesaicharan/portfolio",
     livedemo: "https://saicharan-40t.pages.dev",
   },
   {
-    name: "dsa-trace",
+    name: "dsa trace",
     year: "2026",
     description:
-      "Full-stack AI DSA learning platform: paste any problem and watch an AI-generated, step-by-step animated dry-run synced with Python/Java/C++ code, live variable state and call stacks — or trace your own code for real. Around that core: a Complexity Lab measuring empirical growth vs Big-O, an in-browser compiler, and an A2Z sheet tracker with Java solutions, spaced-repetition revision, hints and cloud sync.",
+      "Full stack AI DSA learning platform: paste any problem and watch an AI generated, step by step animated dry run synced with Python/Java/C++ code, live variable state and call stacks, or trace your own code for real. Around that core: a Complexity Lab measuring empirical growth vs Big O, an in browser compiler, and an A2Z sheet tracker with Java solutions, spaced repetition revision, hints and cloud sync.",
     stack: ["React 19", "TypeScript", "Express 5", "PostgreSQL", "Groq LLM", "Pyodide"],
     repo: "https://github.com/sreesaicharan/ds-visual",
     livedemo: "https://ds-visual.pages.dev",

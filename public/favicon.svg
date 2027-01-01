@@ -1,13 +1,32 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <title>Sai Charan</title>
-  <defs>
-    <linearGradient id="sc-gradient" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#ffffff"/>
-      <stop offset="1" stop-color="#8fe3a8"/>
-    </linearGradient>
-  </defs>
+  <title>Sai Charan at his laptop</title>
   <rect width="64" height="64" rx="14" fill="#060606"/>
   <rect x="1.5" y="1.5" width="61" height="61" rx="12.5" fill="none" stroke="#ffffff" stroke-opacity="0.16" stroke-width="2"/>
-  <text x="32" y="40" text-anchor="middle" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="27" font-weight="700" letter-spacing="-1.5" fill="url(#sc-gradient)">SC</text>
-  <rect x="25" y="47" width="14" height="3.5" rx="1.75" fill="#8fe3a8"/>
+
+  <!-- sparkle above the laptop -->
+  <path d="M54 6 L55.4 11.6 L61 13 L55.4 14.4 L54 20 L52.6 14.4 L47 13 L52.6 11.6 Z" fill="#8fe3a8"/>
+  <circle cx="10" cy="11" r="2" fill="#8fe3a8"/>
+
+  <!-- chair back -->
+  <rect x="10.5" y="30" width="4.5" height="23" rx="2.25" fill="#404040"/>
+
+  <!-- person, side profile facing the laptop -->
+  <circle cx="21" cy="19" r="7.5" fill="#ffffff"/>
+  <path d="M13.5 18 A7.5 7.5 0 0 1 28.5 18 Z" fill="#8fe3a8"/>
+  <circle cx="24.2" cy="21.5" r="1.15" fill="#060606"/>
+  <path d="M16 28 C14.5 34 14 42 14 53 L27 53 C27 42 26.5 33.5 25 28.5 C23.8 25.5 17.2 25.5 16 28 Z" fill="#ffffff"/>
+
+  <!-- arm reaching to the keyboard -->
+  <path d="M23 33 C27 37 31 40.5 35 43.5" fill="none" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round"/>
+  <circle cx="35.5" cy="43.8" r="2.4" fill="#ffffff"/>
+
+  <!-- laptop -->
+  <rect x="35" y="25" width="19" height="15" rx="2.5" fill="#101010" stroke="#ffffff" stroke-width="2.5"/>
+  <rect x="38.5" y="28.6" width="8" height="2.2" rx="1.1" fill="#8fe3a8"/>
+  <rect x="38.5" y="32.4" width="11.5" height="2.2" rx="1.1" fill="#ffffff"/>
+  <rect x="38.5" y="36.2" width="6" height="2.2" rx="1.1" fill="#8fe3a8"/>
+  <polygon points="32,44 57,44 60,49.5 29,49.5" fill="#8fe3a8"/>
+
+  <!-- desk -->
+  <rect x="8" y="52.5" width="48" height="2.8" rx="1.4" fill="#ffffff" fill-opacity="0.9"/>
 </svg>

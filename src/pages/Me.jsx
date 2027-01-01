@@ -77,7 +77,7 @@ export default function Me() {
 
         <ScrollRevealText
           className="me-para me-reveal"
-          text="I'm an 18-year-old CS student at Amrita Vishwa Vidyapeetham, doing my undergrad and recently getting interested in web development."
+          text="I'm an 18 year old CS student at Amrita Vishwa Vidyapeetham, doing my undergrad and recently getting interested in web development."
         />
 
         <p className="me-para">

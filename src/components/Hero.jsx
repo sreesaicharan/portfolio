@@ -15,7 +15,7 @@ export function Hero() {
         <p className="hero-greeting">Hi, I&rsquo;m</p>
         <h1 className="hero-name">Sai<br />Charan</h1>
         <p className="hero-tagline">
-          I build cool &amp; helpful websites —<br />
+          I build cool &amp; helpful websites<br />
           mostly with React, and a lot of curiosity.
         </p>
         <div className="hero-ctas">

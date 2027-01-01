@@ -114,13 +114,13 @@ export function Guestbook() {
             <button ref={btnRef} className="gb-btn" type="submit" disabled={loading || !name.trim() || !message.trim()}>
               {loading ? "signing…" : submitted ? "signed ✓" : "sign the book →"}
             </button>
-            {failed && <span className="gb-failed">couldn&rsquo;t sign — try again in a bit</span>}
+            {failed && <span className="gb-failed">couldn&rsquo;t sign. Try again in a bit</span>}
           </div>
         </form>
 
         <div className="guestbook-entries" data-reveal>
           {entries.length === 0 && (
-            <p className="gb-empty">No entries yet — be the first :)</p>
+            <p className="gb-empty">No entries yet. Be the first :)</p>
           )}
           {entries.map(entry => (
             <div key={entry.id} className="gb-entry">
